@@ -7,6 +7,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    "3 Reels, 7 Fotos": "3 reels, 7 photos",
+    "Aquatrekking im Couloir Samson, bei L'Imbut und am Pont du Tusset": "Aqua trekking in the Couloir Samson, at L'Imbut and at the Pont du Tusset",
+    "Canyoning in der Strubklamm, Rafting": "Canyoning in the Strubklamm, rafting",
+    "Mehrere Tage mit den Gruppen im Wasser und an der Felswand. Der Couloir Samson liegt am Eingang des Grand Canyon, L'Imbut tief unten in der Schlucht, und am Pont du Tusset springen schon die Kleinsten ins Becken.":
+        "Several days with the groups in the water and on the rock face. The Couloir Samson sits at the entrance to the Grand Canyon, L'Imbut deep down in the gorge, and at the Pont du Tusset even the youngest jump into the pool.",
+    "Pont du Tusset · Fotos: VERDON PHOTO": "Pont du Tusset · Photos: VERDON PHOTO",
     '2 Reels, 7 Fotos': '2 reels, 7 photos',
     '3 Reels, 16 Fotos': '3 reels, 16 photos',
     "Aquatrekking im Couloir Samson und bei L'Imbut": "Aqua trekking in the Couloir Samson and at L'Imbut",
@@ -100,6 +106,7 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    "Reel: Aqua-Trekking am Pont du Tusset, Verdon": "Reel: aqua trekking at the Pont du Tusset, Verdon",
     "Akazie im Sonnenuntergang, Namibia": "Acacia at sunset, Namibia",
     "Akaziendornen im Detail, Namibia": "Acacia thorns up close, Namibia",
     "Aquatrekking im Verdon": "Aqua trekking in the Verdon",
