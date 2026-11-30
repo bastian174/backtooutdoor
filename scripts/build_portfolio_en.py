@@ -1,0 +1,169 @@
+"""Erzeugt portfolio-en.html aus portfolio.html (Deutsch ist die Quelle).
+Nach jeder Änderung an portfolio.html neu laufen lassen:  python3 scripts/build_portfolio_en.py
+Bricht ab, wenn ein deutscher Text keine Übersetzung hat."""
+import html, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
+
+TEXT = {
+    "AGB": "Terms",
+    "AQUATREKKING": "AQUA TREKKING",
+    "Alle": "All",
+    "Angebot anfragen": "Request a quote",
+    "Aqua-Trekking in den Gorges du Verdon: der Couloir Samson am Eingang des Grand Canyon und die tiefe Schlucht bei L'Imbut. Oben die Reels im Hochformat, darunter die Fotos.":
+        "Aqua trekking in the Gorges du Verdon: the Couloir Samson at the entrance to the Grand Canyon and the deep gorge at L'Imbut. Reels in portrait format on top, photos below.",
+    "Arbeiten ansehen ↓": "See the work ↓",
+    "Arbeiten nach Thema": "Work by topic",
+    "Back to Outdoor · Bastian Prein · Salzburg, Österreich": "Back to Outdoor · Bastian Prein · Salzburg, Austria",
+    "Canyoning in den Klammen rund um Salzburg: Almbach und Strubklamm. Oben die Reels im Hochformat, darunter die Fotos.":
+        "Canyoning in the gorges around Salzburg: Almbach and Strubklamm. Reels in portrait format on top, photos below.",
+    "Content, der bewegt:": "Content that moves:",
+    "Das vollständige Portfolio schicke ich euch gern auf Anfrage.": "Happy to send you the full portfolio on request.",
+    "Datenschutz": "Privacy",
+    "Eine Auswahl aus meinen Drehs. Die Preise richten sich nach dem Umfang, ein Angebot bekommt ihr auf Anfrage.":
+        "A selection from my shoots. Pricing depends on the scope, you get a quote on request.",
+    "Eine Saison mit Torrent Outdoor auf dem Fluss und in der Schlucht, Salzburger Land.":
+        "A season with Torrent Outdoor on the river and in the gorge, Salzburg region.",
+    "Erzählt mir kurz von eurem Angebot. Spätestens nach zwei Werktagen habt ihr eine Antwort von mir.":
+        "Tell me briefly about what you offer. You'll hear back from me within two working days.",
+    "Fotos und Videos aus Produktionen für Tourenanbieter, eine Gästefarm und Outdoor-Marken. So sieht es aus, wenn ich bei euch vor Ort drehe.":
+        "Photos and videos from shoots for tour operators, a guest farm and outdoor brands. This is what it looks like when I film on location with you.",
+    "Fotos · wischen": "Photos · swipe",
+    "FÜR AKTIVANBIETER": "FOR ACTIVITY PROVIDERS",
+    "FÜR LODGES &amp; REISEVERANSTALTER": "FOR LODGES &amp; TOUR OPERATORS",
+    "Für AOS rafting.at: Boote, Ufer und das türkisgrüne Wasser im Nationalpark Gesäuse.":
+        "For AOS rafting.at: boats, riverbanks and the turquoise water of Gesäuse National Park.",
+    "Gedreht und fotografiert für eine Gästefarm, auf Pirschfahrten und unterwegs im Busch.":
+        "Filmed and photographed for a guest farm, on game drives and out in the bush.",
+    "GÄSTEFARM": "GUEST FARM",
+    "Impressum": "Imprint",
+    "Jetzt anfragen →": "Get in touch →",
+    "KAJAKEN": "KAYAKING",
+    "Kontakt": "Contact",
+    "Kostenloses Gespräch vereinbaren": "Book a free call",
+    "KÜSTE": "COAST",
+    "Leistungen": "Services",
+    "Mehrere Tage mit den Gruppen eines internationalen Tourenanbieters, im Wasser und an der Felswand.":
+        "Several days with the groups of an international tour operator, in the water and on the rock face.",
+    "Mein Portfolio.": "My portfolio.",
+    "Outdoor-Aktivitäten": "Outdoor activities",
+    "Pirschfahrt, Gästefarm und Atlantikküste: ein Rundgang-Reel und zwei Reels im Stil von Gästevideos (UGC), alle im Hochformat, dazu Fotos von Tieren, Landschaft und Menschen unterwegs.":
+        "Game drive, guest farm and Atlantic coast: one walkthrough reel and two guest-style reels (UGC), all in portrait format, plus photos of wildlife, landscape and people on the move.",
+    "Portfolio | Back to Outdoor: Rafting, Canyoning &amp; Safari": "Portfolio | Back to Outdoor: Rafting, Canyoning &amp; Safari",
+    "Reise & Lifestyle": "Travel & lifestyle",
+    "Rundgang": "Walkthrough",
+    "Salzburg, Österreich": "Salzburg, Austria",
+    "So etwas auch für euch? Angebot anfragen": "Want this for you? Request a quote",
+    "Steiermark / Gesäuse": "Styria / Gesäuse",
+    "Tiere": "Wildlife",
+    "Verdon, Frankreich": "Verdon, France",
+    "Zur Website": "To the website",
+    "draußen wie digital.": "outdoors and online.",
+    "Über uns": "About",
+    "← Wischen für weitere Reels →": "← Swipe for more reels →",
+    "· Almbach": "· Almbach",
+    "· Ein Tag auf der Gästefarm": "· A day on the guest farm",
+    "· Safari &amp; Pirschfahrt": "· Safari &amp; game drive",
+    "· Von der Wüste ans Meer": "· From desert to ocean",
+}
+ATTR = {
+    "Akazie im Sonnenuntergang, Namibia": "Acacia at sunset, Namibia",
+    "Akaziendornen im Detail, Namibia": "Acacia thorns up close, Namibia",
+    "Aquatrekking im Verdon": "Aqua trekking in the Verdon",
+    "Back to Outdoor Shirt am Fluss, Gesäuse": "Back to Outdoor shirt by the river, Gesäuse",
+    "Baum am Felsweg, Namibia": "Tree by a rocky trail, Namibia",
+    "Blick in die Verdon-Schlucht mit türkisem Fluss": "View into the Verdon gorge with its turquoise river",
+    "Canyoning am Wasserfall, Salzburg": "Canyoning at a waterfall, Salzburg",
+    "Canyoning-Gruppe im Abstieg, Salzburg": "Canyoning group on the way down, Salzburg",
+    "Drei Giraffen im Busch, Namibia": "Three giraffes in the bush, Namibia",
+    "Felshügel mit Bäumen, Namibia": "Rocky hill with trees, Namibia",
+    "Flussoase aus der Luft, Namibia": "River oasis from the air, Namibia",
+    "Fotos und Reels aus meinen Produktionen: Aquatrekking im Verdon, Rafting und Canyoning in Salzburg, Kajak im Gesäuse und Safari in Namibia.":
+        "Photos and reels from my shoots: aqua trekking in the Verdon, rafting and canyoning in Salzburg, kayaking in the Gesäuse and safari in Namibia.",
+    "Gelbe Blüte im Gras, Namibia": "Yellow flower in the grass, Namibia",
+    "Giraffe schaut in die Kamera, Namibia": "Giraffe looking into the camera, Namibia",
+    "Giraffen und Impalas, Namibia": "Giraffes and impalas, Namibia",
+    "Gruppe beim Aqua-Trekking im Fluss, L&#x27;Imbut": "Group aqua trekking in the river, L&#x27;Imbut",
+    "Gruppe beim Aquatrekking an der Felswand im Verdon": "Group aqua trekking along the rock face in the Verdon",
+    "Gruppe unter der Felswand, L&#x27;Imbut": "Group below the rock face, L&#x27;Imbut",
+    "Kajakfahrer im türkisgrünen Wasser, Steiermark": "Kayaker in turquoise water, Styria",
+    "Lachend in Rafting-Ausrüstung, Steiermark": "Smiling in rafting gear, Styria",
+    "Leopardschildkröte im Geröll, Namibia": "Leopard tortoise among the rocks, Namibia",
+    "Menü öffnen": "Open menu",
+    "Namibia-Fotos": "Namibia photos",
+    "Panorama der Verdon-Schlucht mit Fluss": "Panorama of the Verdon gorge and river",
+    "Rafting-Boot in Stromschnellen, Salzburg": "Raft in the rapids, Salzburg",
+    "Rafting-Pause im Fluss, Steiermark": "Rafting break in the river, Styria",
+    "Rafting-Team im Wildwasser, Salzburg": "Rafting team in whitewater, Salzburg",
+    "Reel: Aqua-Trekking an L&#x27;Imbut, Verdon": "Reel: aqua trekking at L&#x27;Imbut, Verdon",
+    "Reel: Aqua-Trekking im Couloir Samson, Verdon": "Reel: aqua trekking in the Couloir Samson, Verdon",
+    "Reel: Canyoning am Almbach, Salzburg": "Reel: canyoning at the Almbach, Salzburg",
+    "Reel: Canyoning in der Strubklamm, Salzburg": "Reel: canyoning in the Strubklamm, Salzburg",
+    "Rundgang-Reel: Safari und Pirschfahrt in Namibia": "Walkthrough reel: safari and game drive in Namibia",
+    "Salzburg-Fotos": "Salzburg photos",
+    "Schildkröte am Felshang, Namibia": "Tortoise on a rocky slope, Namibia",
+    "Strauß im Abendlicht, Namibia": "Ostrich in the evening light, Namibia",
+    "Teilnehmer beim Aquatrekking im Wasser, Verdon": "Aqua trekking participants in the water, Verdon",
+    "Tiere der Savanne, Namibia": "Savanna wildlife, Namibia",
+    "UGC-Reel: Ein Tag auf der Gästefarm in Namibia": "UGC reel: a day on a guest farm in Namibia",
+    "UGC-Reel: Von der Wüste an den Atlantik, Namibia": "UGC reel: from the desert to the Atlantic, Namibia",
+    "Unterwegs im Busch, Namibia": "Out in the bush, Namibia",
+    "Verdon-Fotos": "Verdon photos",
+    "Warzenschweine auf dem Pfad, Namibia": "Warthogs on the trail, Namibia",
+    "Weite Savanne unter Wolken, Namibia": "Wide savanna under clouds, Namibia",
+    "Weiter": "Next",
+    "Zurück": "Back",
+}
+SAME = {"Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+        "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
+        "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
+LINKS = {
+    'href="index.html#kontakt"': 'href="index-en.html#kontakt"', 'href="index.html#leistungen"': 'href="index-en.html#leistungen"',
+    'href="index.html#mediakit"': 'href="index-en.html#mediakit"', 'href="index.html#ueberuns"': 'href="index-en.html#ueberuns"',
+    'href="index.html#journal"': 'href="journal-en.html"', 'href="index.html"': 'href="index-en.html"',
+    '<html lang="de">': '<html lang="en">', 'content="de_AT"': 'content="en_GB"',
+    '<link rel="canonical" href="https://backtooutdoor.com/portfolio.html">': '<link rel="canonical" href="https://backtooutdoor.com/portfolio-en.html">',
+    '<meta property="og:url" content="https://backtooutdoor.com/portfolio.html">': '<meta property="og:url" content="https://backtooutdoor.com/portfolio-en.html">',
+    '"url": "https://backtooutdoor.com/portfolio.html"': '"url": "https://backtooutdoor.com/portfolio-en.html"',
+    '<a href="portfolio.html" class="active" hreflang="de">DE</a>': '<a href="portfolio.html" hreflang="de">DE</a>',
+    '<a href="portfolio-en.html" hreflang="en">EN</a>': '<a href="portfolio-en.html" class="active" hreflang="en">EN</a>',
+}
+
+
+def main():
+    s = open(SRC, encoding="utf-8").read()
+    head, body = s.split("<body", 1)
+    # Sichtbare Texte im Body (ohne Skripte/Styles) übersetzen
+    parts = re.split(r"(<script.*?</script>|<style.*?</style>)", body, flags=re.S)
+    missing = set()
+    def tx(m):
+        raw = m.group(1); t = raw.strip()
+        if not t or t.startswith("{"): return m.group(0)
+        if t in TEXT: return ">" + raw.replace(t, TEXT[t]) + "<"
+        if t not in SAME: missing.add(t)
+        return m.group(0)
+    for i in range(0, len(parts), 2):
+        parts[i] = re.sub(r">([^<>]+)<", tx, parts[i])
+    body = "".join(parts)
+    def ta(m):
+        v = m.group(2)
+        if v in ATTR: return f'{m.group(1)}="{ATTR[v]}"'
+        if v not in SAME and not v.startswith(("http", "/", "assets", "#")) and m.group(1) != "content": missing.add(v)
+        return m.group(0)
+    body = re.sub(r'(alt|aria-label|title)="([^"]+)"', ta, body)
+    # Kopf: Titel, Beschreibung
+    for de, en in list(TEXT.items()) + list(ATTR.items()):
+        head = head.replace(f'content="{de}"', f'content="{en}"').replace(f"<title>{de}</title>", f"<title>{en}</title>")
+        head = head.replace(f'"description": "{de}"', f'"description": "{en}"').replace(f'"name": "{de}"', f'"name": "{en}"')
+    s = head + "<body" + body
+    # Reels auf englische Versionen umstellen
+    s = re.sub(r'assets/video/((?:namibia|verdon|salzburg)-[a-z-]+?)\.(mp4|jpg)', r'assets/video/\1-en.\2', s)
+    for a, b in LINKS.items(): s = s.replace(a, b)
+    if missing:
+        sys.exit("Ohne Übersetzung:\n  " + "\n  ".join(sorted(missing)))
+    open(DST, "w", encoding="utf-8").write(s)
+    print("portfolio-en.html geschrieben")
+
+
+main()
