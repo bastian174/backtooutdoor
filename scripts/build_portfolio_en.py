@@ -7,6 +7,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    '1 Reel, 8 Fotos': '1 reel, 8 photos',
+    'Abseilen, Wasserfälle, Klammen': 'Abseiling, waterfalls, gorges',
+    'Frankreich · bei Nizza': 'France · near Nice',
+    'Orte': 'Places',
+    'Sierra de Guara, bei Nizza': 'Sierra de Guara, near Nice',
+    'Spanien · Sierra de Guara': 'Spain · Sierra de Guara',
+    'Spanien, Frankreich': 'Spain, France',
+    'Namibia · Verdon · Salzburg · Gesäuse · Canyoning': 'Namibia · Verdon · Salzburg · Gesäuse · Canyoning',
+    'Touren, die ich selbst mitgegangen bin, in Spanien und Frankreich. Die Liste wird länger.': 'Trips I went on myself, in Spain and France. The list keeps growing.',
     "Afrika": "Africa",
     "Frankreich": "France",
     "Steiermark": "Styria",
@@ -110,6 +119,18 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Abseilen am Wasserfall, Sierra de Guara': 'Abseiling down a waterfall, Sierra de Guara',
+    'Abseilen neben dem Wasserfall, von oben fotografiert, bei Nizza': 'Abseiling beside the waterfall, shot from above, near Nice',
+    'Canyoning-Fotos Frankreich': 'Canyoning photos France',
+    'Canyoning-Fotos Spanien': 'Canyoning photos Spain',
+    'Grimasse mit Helm und Neopren, Sierra de Guara': 'Pulling a face in helmet and wetsuit, Sierra de Guara',
+    'Gruppe vor dem Wasserfall, bei Nizza': 'Group in front of the waterfall, near Nice',
+    'Guide zeigt auf den Abseilenden am Wasserfall': 'Guide pointing at the abseiler by the waterfall',
+    'Jubel in der Klamm, Sierra de Guara': 'Cheering in the gorge, Sierra de Guara',
+    'Pause im Trockenanzug mit Ausrüstung, Sierra de Guara': 'Break in a drysuit with gear, Sierra de Guara',
+    'Reel: Canyoning in der Sierra de Guara, Spanien': 'Reel: canyoning in the Sierra de Guara, Spain',
+    'Team am Fuß eines hohen Wasserfalls, bei Nizza': 'Team at the foot of a tall waterfall, near Nice',
+    'Wasserfall mit rotem Seil, Sierra de Guara': 'Waterfall with a red rope, Sierra de Guara',
     "Revier wählen": "Choose a region",
     "Reel: Aqua-Trekking am Pont du Tusset, Verdon": "Reel: aqua trekking at the Pont du Tusset, Verdon",
     "Akazie im Sonnenuntergang, Namibia": "Acacia at sunset, Namibia",
@@ -159,7 +180,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
@@ -202,7 +223,7 @@ def main():
         head = head.replace(f'"description": "{de}"', f'"description": "{en}"').replace(f'"name": "{de}"', f'"name": "{en}"')
     s = head + "<body" + body
     # Reels auf englische Versionen umstellen
-    s = re.sub(r'assets/video/((?:namibia|verdon|salzburg)-[a-z-]+?)\.(mp4|jpg)', r'assets/video/\1-en.\2', s)
+    s = re.sub(r'assets/video/((?:namibia|verdon|salzburg|canyoning)-[a-z-]+?)\.(mp4|jpg)', r'assets/video/\1-en.\2', s)
     for a, b in LINKS.items(): s = s.replace(a, b)
     if missing:
         sys.exit("Ohne Übersetzung:\n  " + "\n  ".join(sorted(missing)))
