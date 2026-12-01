@@ -140,6 +140,7 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Blick in die Schlucht am Couloir Samson': 'View into the gorge at the Couloir Samson',
     'Reel: Rafting auf grünem Wasser, Gesäuse': 'Reel: rafting on green water, Gesäuse',
     'Reel: Mitten ins Wildwasser, Gesäuse': 'Reel: right into the whitewater, Gesäuse',
     'Reel: Die Schlucht von oben, Gesäuse': 'Reel: the gorge from above, Gesäuse',
