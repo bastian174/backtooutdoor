@@ -7,6 +7,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    "Afrika": "Africa",
+    "Frankreich": "France",
+    "Steiermark": "Styria",
+    "Österreich": "Austria",
     "3 Reels, 7 Fotos": "3 reels, 7 photos",
     "Aquatrekking im Couloir Samson, bei L'Imbut und am Pont du Tusset": "Aqua trekking in the Couloir Samson, at L'Imbut and at the Pont du Tusset",
     "Canyoning in der Strubklamm, Rafting": "Canyoning in the Strubklamm, rafting",
@@ -106,6 +110,7 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    "Revier wählen": "Choose a region",
     "Reel: Aqua-Trekking am Pont du Tusset, Verdon": "Reel: aqua trekking at the Pont du Tusset, Verdon",
     "Akazie im Sonnenuntergang, Namibia": "Acacia at sunset, Namibia",
     "Akaziendornen im Detail, Namibia": "Acacia thorns up close, Namibia",
@@ -154,7 +159,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Verdon · Salzburg · Gesäuse · Namibia", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Verdon · Salzburg · Gesäuse · Namibia", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
