@@ -7,6 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Rafting · Verdon · Fotos: Verdon-Pictures.com': 'Rafting · Verdon · Photos: Verdon-Pictures.com',
+    '4 Touren, je ein Reel': '4 tours, one reel each',
     '3 Reels, 10 Fotos': '3 reels, 10 photos',
     '3 Reels, 7 Fotos': '3 reels, 7 photos',
     'Kajak und Rafting auf der Enns, fotografiert und gefilmt für die Website und die Kanäle von AOS rafting.at.': 'Kayaking and rafting on the Enns, photographed and filmed for the website and channels of AOS rafting.at.',
@@ -142,6 +144,9 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Rafting im Verdon': 'Reel: rafting in the Verdon',
+    'Porträt als Rafting-Guide im Verdon': 'Portrait as a rafting guide in the Verdon',
+    'Raft in der Gischt, Verdon': 'Raft in the spray, Verdon',
     'Giraffen in der Savanne, Namibia': 'Giraffes in the savanna, Namibia',
     'Blick in die Schlucht am Couloir Samson': 'View into the gorge at the Couloir Samson',
     'Reel: Rafting auf grünem Wasser, Gesäuse': 'Reel: rafting on green water, Gesäuse',
