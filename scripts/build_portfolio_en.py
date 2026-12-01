@@ -7,6 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    '3 Reels, 7 Fotos': '3 reels, 7 photos',
     'Kajak und Rafting auf der Enns, fotografiert und gefilmt für die Website und die Kanäle von AOS rafting.at.': 'Kayaking and rafting on the Enns, photographed and filmed for the website and channels of AOS rafting.at.',
     'Rafting · Enns im Gesäuse': 'Rafting · Enns in the Gesäuse',
     '3 Touren, je ein Reel': '3 tours, one reel each',
