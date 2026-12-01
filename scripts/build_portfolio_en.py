@@ -7,6 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Canyoning in Strubklamm und Almbach, Rafting': 'Canyoning in the Strubklamm and Almbach, rafting',
+    'Canyoning · Almbach': 'Canyoning · Almbach',
+    'Canyoning · Strubklamm': 'Canyoning · Strubklamm',
     'Pro Ort ein Reel und Fotos': 'One reel and photos per place',
     'Bei Nizza': 'Near Nice',
     'Abseilen, Wasserfälle, Klammen': 'Abseiling, waterfalls, gorges',
@@ -120,6 +123,14 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Canyoning in der Almbachklamm, Salzburg': 'Reel: canyoning in the Almbach gorge, Salzburg',
+    'Almbach-Fotos': 'Almbach photos',
+    'Strubklamm-Fotos': 'Strubklamm photos',
+    'Rafting-Fotos': 'Rafting photos',
+    'Canyoning-Gruppe auf den Felsen in der Almbachklamm': 'Canyoning group on the rocks in the Almbach gorge',
+    'Schwimmen in einer Gumpe, Almbachklamm': 'Swimming in a pool, Almbach gorge',
+    'Ausgewaschener Fels mit Gumpen, Almbachklamm': 'Water-worn rock with pools, Almbach gorge',
+    'Gruppe steigt über Felsblöcke, Almbachklamm': 'Group climbing over boulders, Almbach gorge',
     'Reel: Canyoning bei Nizza, Frankreich': 'Reel: canyoning near Nice, France',
     'Abseilen am Wasserfall, Sierra de Guara': 'Abseiling down a waterfall, Sierra de Guara',
     'Abseilen neben dem Wasserfall, von oben fotografiert, bei Nizza': 'Abseiling beside the waterfall, shot from above, near Nice',
@@ -182,7 +193,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"Rafting", "05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
