@@ -7,6 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Österreich · Weißbach bei Grödig': 'Austria · Weißbach near Grödig',
+    'Weißbach bei Grödig': 'Weißbach near Grödig',
+    'Spanien, Frankreich, Österreich': 'Spain, France, Austria',
     'Rafting · Verdon · Fotos: Verdon-Pictures.com': 'Rafting · Verdon · Photos: Verdon-Pictures.com',
     '4 Touren, je ein Reel': '4 tours, one reel each',
     '3 Reels, 10 Fotos': '3 reels, 10 photos',
@@ -144,6 +147,8 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Video: Unter dem Wasserfall, Weißbach bei Grödig': 'Video: under the waterfall, Weißbach near Grödig',
+    'Video: Durch die Klamm, Weißbach bei Grödig': 'Video: through the gorge, Weißbach near Grödig',
     'Reel: Rafting im Verdon': 'Reel: rafting in the Verdon',
     'Porträt als Rafting-Guide im Verdon': 'Portrait as a rafting guide in the Verdon',
     'Raft in der Gischt, Verdon': 'Raft in the spray, Verdon',
@@ -251,7 +256,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"↗", "2", "Canyons", "Rafting", "05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"3", "↗", "2", "Canyons", "Rafting", "05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
