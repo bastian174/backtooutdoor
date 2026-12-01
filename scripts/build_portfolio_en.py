@@ -159,7 +159,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Verdon · Salzburg · Gesäuse · Namibia", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
