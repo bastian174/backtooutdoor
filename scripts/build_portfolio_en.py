@@ -7,6 +7,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Kajak und Rafting auf der Enns, fotografiert und gefilmt für die Website und die Kanäle von AOS rafting.at.': 'Kayaking and rafting on the Enns, photographed and filmed for the website and channels of AOS rafting.at.',
+    'Rafting · Enns im Gesäuse': 'Rafting · Enns in the Gesäuse',
+    '3 Touren, je ein Reel': '3 tours, one reel each',
+    'Aquatrekking · Couloir Samson': 'Aqua trekking · Couloir Samson',
+    'Aquatrekking · L&#x27;Imbut': 'Aqua trekking · L&#x27;Imbut',
+    'Aquatrekking · Pont du Tusset · Fotos im Reel: VERDON PHOTO': 'Aqua trekking · Pont du Tusset · Photos in the reel: VERDON PHOTO',
     'Deine nächste Tour bei Torrent Outdoor buchen': 'Book your next tour with Torrent Outdoor',
     'Affiliate-Link · Buchung direkt beim Anbieter': 'Affiliate link · you book directly with the provider',
     'Aquatrekking · Couloir Samson und L&#x27;Imbut': 'Aqua trekking · Couloir Samson and L&#x27;Imbut',
@@ -134,6 +140,15 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Rafting auf grünem Wasser, Gesäuse': 'Reel: rafting on green water, Gesäuse',
+    'Reel: Mitten ins Wildwasser, Gesäuse': 'Reel: right into the whitewater, Gesäuse',
+    'Reel: Die Schlucht von oben, Gesäuse': 'Reel: the gorge from above, Gesäuse',
+    'Raft in der Ennsschlucht, von oben': 'Raft in the Enns gorge, from above',
+    'Gruppe beim Aquatrekking an der Felswand, Couloir Samson': 'Group aqua trekking along the rock face, Couloir Samson',
+    'Blick in die Verdon-Schlucht bei L&#x27;Imbut': 'View into the Verdon gorge at L&#x27;Imbut',
+    'Panorama der Verdon-Schlucht beim Pont du Tusset': 'Panorama of the Verdon gorge at the Pont du Tusset',
+    'Lachend in Rafting-Ausrüstung, Gesäuse': 'Smiling in rafting gear, Gesäuse',
+    'Rafting-Pause im Fluss, Gesäuse': 'Rafting break in the river, Gesäuse',
     'Reel: Die Wand hinunter, Strubklamm': 'Reel: down the rock face, Strubklamm',
     'Reel: Paddel hoch, Rafting Salzburg': 'Reel: paddles up, rafting Salzburg',
     'Canyoning-Gruppe im Abstieg, Strubklamm': 'Canyoning group on the way down, Strubklamm',
@@ -270,7 +285,7 @@ def main():
         head = head.replace(f'"description": "{de}"', f'"description": "{en}"').replace(f'"name": "{de}"', f'"name": "{en}"')
     s = head + "<body" + body
     # Reels auf englische Versionen umstellen
-    s = re.sub(r'assets/video/((?:namibia|verdon|salzburg|canyoning)-[a-z-]+?)\.(mp4|jpg)', r'assets/video/\1-en.\2', s)
+    s = re.sub(r'assets/video/((?:namibia|verdon|salzburg|canyoning|gesaeuse)-[a-z-]+?)\.(mp4|jpg)', r'assets/video/\1-en.\2', s)
     for a, b in LINKS.items(): s = s.replace(a, b)
     if missing:
         sys.exit("Ohne Übersetzung:\n  " + "\n  ".join(sorted(missing)))
