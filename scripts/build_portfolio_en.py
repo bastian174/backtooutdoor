@@ -132,6 +132,11 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Rutschen durch die Almbachklamm, Salzburg': 'Reel: sliding through the Almbach gorge, Salzburg',
+    'Sprung in die grüne Gumpe, Almbachklamm': 'Jumping into the green pool, Almbach gorge',
+    'Gruppe im Becken vor dem Wasserfall, Almbachklamm': 'Group in the pool below the waterfall, Almbach gorge',
+    'Selfie mit Helm in der Almbachklamm': 'Selfie with helmet in the Almbach gorge',
+    'Wasserfall unter der Staumauer, Almbach': 'Waterfall below the dam, Almbach',
     'Reel: Canyoning unter dem Wasserfall, Strubklamm': 'Reel: canyoning under the waterfall, Strubklamm',
     'Rutschen über eine Stufe, Strubklamm': 'Sliding down a step, Strubklamm',
     'Reel: Rafting bei Hochwasser, Salzburg': 'Reel: rafting at high water, Salzburg',
