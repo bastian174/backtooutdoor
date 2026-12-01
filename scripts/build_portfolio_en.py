@@ -7,6 +7,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Aquatrekking · Couloir Samson und L&#x27;Imbut': 'Aqua trekking · Couloir Samson and L&#x27;Imbut',
+    'Aquatrekking · Pont du Tusset': 'Aqua trekking · Pont du Tusset',
+    '3 Reels, 4 Fotos': '3 reels, 4 photos',
     'Spanien': 'Spain',
     'Canyon bei Nizza': 'Canyon near Nice',
     'Canyons, die ich selbst gegangen bin. Pro Canyon ein Reel und die besten Fotos.': 'Canyons I have done myself. One reel and the best photos for each.',
@@ -129,6 +132,7 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Canyoning am Almbach, Salzburg': 'Reel: canyoning on the Almbach, Salzburg',
     'Blick von oben in die Klamm, bei Nizza': 'Looking down into the gorge, near Nice',
     'Almbach-Fotos öffnen': 'Open Almbach photos',
     'Strubklamm-Fotos öffnen': 'Open Strubklamm photos',
