@@ -7,6 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DST = os.path.join(ROOT, "portfolio.html"), os.path.join(ROOT, "portfolio-en.html")
 
 TEXT = {
+    'Deine nächste Tour bei Torrent Outdoor buchen': 'Book your next tour with Torrent Outdoor',
+    'Affiliate-Link · Buchung direkt beim Anbieter': 'Affiliate link · you book directly with the provider',
     'Aquatrekking · Couloir Samson und L&#x27;Imbut': 'Aqua trekking · Couloir Samson and L&#x27;Imbut',
     'Aquatrekking · Pont du Tusset': 'Aqua trekking · Pont du Tusset',
     '3 Reels, 4 Fotos': '3 reels, 4 photos',
@@ -132,6 +134,15 @@ TEXT = {
     "· Von der Wüste ans Meer": "· From desert to ocean",
 }
 ATTR = {
+    'Reel: Die Wand hinunter, Strubklamm': 'Reel: down the rock face, Strubklamm',
+    'Reel: Paddel hoch, Rafting Salzburg': 'Reel: paddles up, rafting Salzburg',
+    'Canyoning-Gruppe im Abstieg, Strubklamm': 'Canyoning group on the way down, Strubklamm',
+    'Schwimmen in der engen Klamm, Strubklamm': 'Swimming through the narrow gorge, Strubklamm',
+    'Grüne Gumpe zwischen Felswänden, Strubklamm': 'Green pool between rock walls, Strubklamm',
+    'Jubel im Raft, Salzburg': 'Cheering in the raft, Salzburg',
+    'Rafting-Gruppe in der Welle, Salzburg': 'Rafting group in the wave, Salzburg',
+    'Raft mitten in der Welle, Salzburg': 'Raft right in the wave, Salzburg',
+    'Blaues Raft im Wildwasser, Salzburg': 'Blue raft in whitewater, Salzburg',
     'Reel: Rutschen durch die Almbachklamm, Salzburg': 'Reel: sliding through the Almbach gorge, Salzburg',
     'Sprung in die grüne Gumpe, Almbachklamm': 'Jumping into the green pool, Almbach gorge',
     'Gruppe im Becken vor dem Wasserfall, Almbachklamm': 'Group in the pool below the waterfall, Almbach gorge',
@@ -216,7 +227,7 @@ ATTR = {
     "Weiter": "Next",
     "Zurück": "Back",
 }
-SAME = {"2", "Canyons", "Rafting", "05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
+SAME = {"↗", "2", "Canyons", "Rafting", "05", "Canyoning", "Sierra de Guara", "Gesäuse", "Salzburg", "Verdon", "01", "02", "03", "04", "AOS rafting.at", "Almbach", "Couloir Samson", "L&#x27;Imbut", "Reels", "Strubklamm", "Torrent Outdoor", "Namibia · Verdon · Salzburg · Gesäuse", "Back to", "Back to Outdoor", "Back to Outdoor Logo", "CANYONING", "COULOIR SAMSON", "DE", "EN", "Instagram", "Journal",
         "L'IMBUT", "Media Kit", "Namibia", "Outdoor", "Portfolio", "RAFTING", "REELS", "Reel", "Reels · 9:16", "SAFARI", "UGC",
         "Video", "info@backtooutdoor.com", "|", "·", "‹", "›", "· Couloir Samson", "· L&#x27;Imbut", "· Strubklamm"}
 LINKS = {
