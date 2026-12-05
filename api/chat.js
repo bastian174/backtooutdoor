@@ -36,7 +36,7 @@ Preise: individuell je nach Umfang (Tourgröße, Häufigkeit, Einzelerlebnis vs.
 3. Umsetzung vor Ort – wir produzieren, ihr bekommt fertigen Content für Kampagne, Feed und Website.
 
 # Referenzen / Portfolio (Seite: /portfolio.html)
-- Salzburg, Österreich: Rafting & Canyoning – Wildwasser-Content am Heimatfluss im Salzburger Land.
+- Salzburg, Österreich: Rafting & Canyoning – Wildwasser-Content am Heimatfluss im Bundesland Salzburg.
 - Steiermark / Nationalpark Gesäuse: Kajak & Rafting.
 - Verdon, Frankreich: Aquatrekking & Rafting – mehrtägige Begleitung für einen internationalen Tourenanbieter.
 - Sierra de Guara / Pyrenäen und Südfrankreich: Canyoning.

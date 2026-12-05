@@ -103,7 +103,7 @@ TEXT = {
     "Datenschutz": "Privacy",
     "Eine Auswahl aus meinen Drehs. Die Preise richten sich nach dem Umfang, ein Angebot bekommt ihr auf Anfrage.":
         "A selection from my shoots. Pricing depends on the scope, you get a quote on request.",
-    "Eine Saison mit Torrent Outdoor auf dem Fluss und in der Schlucht, Salzburger Land.":
+    "Eine Saison mit Torrent Outdoor auf dem Fluss und in der Schlucht, Bundesland Salzburg.":
         "A season with Torrent Outdoor on the river and in the gorge, Salzburg region.",
     "Erzählt mir kurz von eurem Angebot. Spätestens nach zwei Werktagen habt ihr eine Antwort von mir.":
         "Tell me briefly about what you offer. You'll hear back from me within two working days.",
