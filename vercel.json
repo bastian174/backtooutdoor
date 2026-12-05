@@ -30,6 +30,11 @@
       "source": "/immobilien-en",
       "destination": "/optimist-prein-en",
       "permanent": true
+    },
+    {
+      "source": "/torrent",
+      "destination": "/api/go?l=torrent-social",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -48,6 +53,10 @@
     {
       "source": "/optimist-prein/agb",
       "destination": "/op-agb.html"
+    },
+    {
+      "source": "/links",
+      "destination": "/links.html"
     }
   ],
   "headers": [

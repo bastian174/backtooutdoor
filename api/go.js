@@ -12,6 +12,8 @@ const { PRODUKTE, teil2Ziel } = require("./_produkte");
 
 const ZIELE = {
   "torrent-outdoor": "https://shop.peak-infinity.eu/de/102",
+  // Instagram/Facebook (Bio-Linkseite, Kurzlink /torrent) – eigener Slug, damit Social-Klicks getrennt gezählt werden
+  "torrent-social": "https://shop.peak-infinity.eu/de/102",
 };
 // E-Book Teil 2 → CopeCart-Checkout (aus _produkte.js)
 for (const slug of Object.keys(PRODUKTE)) ZIELE[slug + "-teil-2"] = teil2Ziel(slug);
