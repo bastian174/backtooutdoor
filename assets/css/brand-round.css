@@ -62,3 +62,7 @@ html body .parts .part,html body .steps .step,html body .extras > div,html body 
 html body .part li::before{border-radius:var(--r-pill)!important}
 
 html body .shop-cat-header{border-radius:0!important}
+
+/* Linien-Raster (Leistungen, Zielgruppen, Journal): ein runder Block, Karten innen bündig – keine grauen Ecken */
+html body :is(.pkg-grid,.aud-grid,.journal-grid){border-radius:var(--r)!important;overflow:hidden}
+html body :is(.pkg-grid,.aud-grid,.journal-grid) > *:not(#x){border-radius:0!important}
