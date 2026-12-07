@@ -171,3 +171,11 @@ html.br-lock #opFly{opacity:0}
 @media (max-width:900px){.op-hero .hero-col{width:100%}.hero.op-hero::after{background:linear-gradient(180deg,rgba(11,13,15,.6) 0%,rgba(11,13,15,.8) 50%,rgba(11,13,15,.92) 100%)!important}}
 .op-fields5 .intro-not{margin-top:14px}
 .op-fields5 .intro-not .not{color:var(--text);font-weight:600}
+
+/* Fokus 5 Leistungen (07.12.): Studio 2×2, Leistungen 3 + 2 */
+.op-fields5 .f5-grid .f5{grid-column:span 3!important;padding:30px 30px 36px 0;border-right:1px solid var(--op-hair);border-top:0;border-left:0}
+.op-fields5 .f5-grid .f5:nth-child(even){padding-left:30px;border-right:0}
+.op-fields5 .f5-grid .f5:nth-child(n+3){border-top:1px solid var(--op-hair)}
+@media (max-width:1100px){.op-fields5 .f5-grid .f5{grid-column:span 1!important}}
+@media (max-width:600px){.op-fields5 .f5-grid .f5,.op-fields5 .f5-grid .f5:nth-child(even){grid-column:1/-1!important;padding:26px 0;border-right:0}.op-fields5 .f5-grid .f5:nth-child(2){border-top:1px solid var(--op-hair)}}
+@media (min-width:1101px){.op-services .svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
