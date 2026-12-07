@@ -35,8 +35,8 @@
 /* Pin: Fotos in echtem Format (nichts abgeschnitten): scharfes Foto vorn, unscharfe Kopie füllt den Rest */
 .pn-slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
 .pn-slide.on{opacity:1}
-.pn-slide .bg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(18px) brightness(.7)}
-.pn-slide .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.pn-slide .bg{display:none}
+.pn-slide .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dev.pin .tag{bottom:-34px}
 
 /* Bühne aktiv (nur mit fx): gepinnt, Geräte fliegen durch den Raum */
