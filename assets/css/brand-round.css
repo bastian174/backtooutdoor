@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Back to Outdoor – einheitliche Formensprache: ALLES RUND
+   Ein Wertesystem für die ganze Seite (alle Sprachen, alle Seitentypen).
+   Neue Elemente: --r für Fotos/Videos/Karten/Panels, --r-s für Kleines,
+   --r-pill für Buttons, Tags, Menüpunkte, Eingabefelder, Schalter.
+   Wird als letztes Stylesheet (am Seitenende) geladen; alle Selektoren tragen
+   das Präfix `html body`, damit sie gegen ältere Seitenwerte gewinnen.
+   ========================================================================== */
+:root{
+  --r-pill:999px;
+  --r:20px;
+  --r-s:12px;
+  --radius:20px;
+}
+
+/* ---------- Buttons, Tags, Schalter: Pille ---------- */
+html body .btn,html body .btn.ghost,html body .btn.dark,html body .btn.main,html body .btn.full,html body .btn-free,html body .btn-paid,html body .nav-cta,html body .pf-textlink-btn,html body button.btn,html body a.btn,html body input[type=submit],html body input[type=button],html body .tag-chip,html body .label,html body .count,html body .badge,html body .chip,html body .pill,html body .lang-switch a,html body .lang-switch span,html body .ci-chip,html body .cat-chip,html body .filter-btn,html body .shop-filter button,html body .cta-btn,html body .mk-btn,html body .flow-btn{
+  border-radius:var(--r-pill)!important;
+}
+html body button.nav-toggle,html body button.burger,html body button[aria-label],html body .nav-burger{
+  border-radius:var(--r-pill)!important;
+}
+html body input:not([type=checkbox]):not([type=radio]):not([type=range]),html body select,html body textarea{
+  border-radius:var(--r-s)!important;
+}
+html body img:not(.logo):not(.hero-logo-watermark):not([class*="logo"]):not(.fg):not(.bg),html body video,html body iframe,html body .p-photo,html body .portfolio-banner,html body .ph,html body .hp,html body .hp.cover,html body .lc-slide,html body .proc-ph,html body .paths-ban,html body figure,html body figure img,html body .j-thumb,html body .ov-thumb,html body img.fl-img,html body img.second,html body img.cover{
+  border-radius:var(--r)!important;
+}
+html body img.ov-thumb,html body .ph{border-radius:var(--r-s)!important}
+html body .hp{overflow:hidden}
+html body .hp .fg,html body .hp .bg{border-radius:0!important}
+html body button.cover,html body .cover-btn{border-radius:var(--r)!important}
+html body .faq-item,html body .j-card,html body .j-card.feature,html body .mk-card,html body .addon-card,html body .aud-card,html body .shop-card,html body .shop-card-wide,html body .shop-b2b,html body .rel-card,html body .ov-card,html body .product,html body .tour-box,html body .tour-box.gyg,html body .ig-box,html body .note-box,html body .author-box,html body .toc-card,html body .legal-card,html body .step-note,html body .fee-table,html body .fee-row,html body .j-article-foot,html body .j-shop-cta,html body .journal-pointer,html body section.cta,html body .cta-box,html body .info-box,html body .callout,html body .quote-box,html body .card,html body .box,html body .panel,html body .journal-grid,html body .portfolio-cta,html body .rf-client-card{
+  border-radius:var(--r)!important;
+}
+html body .journal-grid{overflow:hidden}
+html body .j-card{overflow:hidden}
+html body .fee-row{border-radius:var(--r-s)!important}
+html body .rf-regions,html body .pf-rtabs{border-radius:var(--r) var(--r) 0 0!important}
+html body .rf-regions button:first-child,html body .pf-rtab:first-child{border-top-left-radius:var(--r)!important}
+html body .rf-regions button:last-child,html body .pf-rtab:last-child{border-top-right-radius:var(--r)!important}
+html body .rf-stage,html body .pr-stage{border-radius:0 0 var(--r) var(--r)!important}
+html body .rf-regions+.rf-stage{border-radius:0 0 var(--r) var(--r)!important}
+html body .rf-stage:only-child,html body .pr-stage:only-child{border-radius:var(--r)!important}
+html body .sk-pin{border-radius:var(--r)!important}
+html body .sk-laptop .scr{border-radius:var(--r) var(--r) 4px 4px!important}
+html body nav a.active,html body .nav-links a.active,html body .nav-links a,html body .menu a{border-radius:var(--r-pill)!important}
+html body .logo img,html body img.logo,html body .nav-logo img{border-radius:0!important}
+html body .why-item,html body .aud-row,html body .footer-bottom{border-radius:0!important}
+html body #leistungen .lc-nav button{border-radius:var(--r)!important;overflow:hidden}
+html body #leistungen .lc-nav button i{border-radius:0!important}
+html body .shop-card a,html body .shop-card > a,html body .shop-card a.shop-btn,html body .shop-b2b a,html body nav.shop-jump a,html body nav.ov-chips a,html body nav.bto-catbar a,html body .bto-catbar-in a,html body .ov-card a,html body .rel-card a,html body .tour-box a,html body .j-shop-cta a,html body .step-note a.btn,html body .hero-chips a,html body .hero-chips span,html body .chips a,html body .chips span,html body .cat-nav a,html body .jump a{
+  border-radius:var(--r-pill)!important;
+}
+html body .lc-nav button{border-radius:var(--r)!important}
+html body .rf-regions button,html body .pf-rtab{border-radius:0!important}
+html body .rf-regions button:first-child,html body .pf-rtab:first-child{border-top-left-radius:var(--r)!important}
+html body .rf-regions button:last-child,html body .pf-rtab:last-child{border-top-right-radius:var(--r)!important}
+html body .dev .scr,html body .sk-laptop .scr,html body .sk-phone .scr{border-radius:var(--r-s)!important}
+html body .sk-laptop .scr{border-radius:var(--r) var(--r) 6px 6px!important}
+html body .parts .part,html body .steps .step,html body .extras > div,html body div.form,html body .form{border-radius:var(--r)!important}
+html body .part li::before{border-radius:var(--r-pill)!important}
+
+html body .shop-cat-header{border-radius:0!important}
