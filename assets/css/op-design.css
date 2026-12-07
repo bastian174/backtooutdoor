@@ -179,3 +179,10 @@ html.br-lock #opFly{opacity:0}
 @media (max-width:1100px){.op-fields5 .f5-grid .f5{grid-column:span 1!important}}
 @media (max-width:600px){.op-fields5 .f5-grid .f5,.op-fields5 .f5-grid .f5:nth-child(even){grid-column:1/-1!important;padding:26px 0;border-right:0}.op-fields5 .f5-grid .f5:nth-child(2){border-top:1px solid var(--op-hair)}}
 @media (min-width:1101px){.op-services .svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Optimierung 07.12.: Ergebnis-Zeile je Leistung, Butterfly-Effect-Stufen im Ablauf, Stock-Hinweis */
+.svc .svc-res{margin-top:12px;font-size:15px;line-height:1.55;color:var(--text);opacity:.9}
+.step .bf{display:block;margin:10px 0 -4px;font-size:13px;font-weight:600;color:var(--teal,#35B3B8)}
+.hotel-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.hotel-note{max-width:760px}
+@media (max-width:600px){.op-foot nav a{padding:6px 0}}
