@@ -30,7 +30,7 @@
   // Startseite: „Die Kamera fährt zurück“ – Video wird zur Karte mit runden Ecken
   var hero = document.querySelector('section.hero#home');
   if (hero) {
-    var layers = hero.querySelectorAll('.hero-video-bg, .hero-video-overlay, .hl-hero');
+    var layers = hero.querySelectorAll('.hero-video-bg, .hero-video-overlay');
     gsap.fromTo(layers, { clipPath: 'inset(0% 0% 0% 0% round 0px)' },
       { clipPath: 'inset(6% 4% 6% 4% round 28px)', ease: 'none', scrollTrigger: Object.assign({ trigger: hero }, scrub) });
     gsap.to(hero.querySelector('.hero-video-bg'), { scale: 1.08, ease: 'none', scrollTrigger: Object.assign({ trigger: hero }, scrub) });
@@ -41,7 +41,6 @@
   var sh = document.querySelector('.shop-page-hero');
   if (sh) {
     gsap.to(sh.querySelector('.hero-video-bg'), { yPercent: 16, ease: 'none', scrollTrigger: Object.assign({ trigger: sh }, scrub) });
-    gsap.to(sh.querySelector('.hl-hero'), { yPercent: 8, ease: 'none', scrollTrigger: Object.assign({ trigger: sh }, scrub) });
     gsap.to(sh.querySelector('h1'), { yPercent: -35, ease: 'none', scrollTrigger: Object.assign({ trigger: sh }, scrub) });
   }
 })();

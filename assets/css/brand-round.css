@@ -109,7 +109,6 @@ html body .hero{background:var(--ink,#132030)}
 /* Fußzeile auf allen Seiten: Höhenlinien-Band + Koordinaten Salzburg */
 html body footer:not(.op-foot){position:relative;isolation:isolate}
 html body footer:not(.op-foot)::before{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;background:url(/assets/brand/hoehenlinien/hl-band.svg) center bottom/cover no-repeat;opacity:.16;pointer-events:none;z-index:-1}
-html body footer:not(.op-foot)::after{content:"47.80° N · 13.04° E";position:absolute;top:22px;right:clamp(16px,4vw,48px);font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:11px;letter-spacing:.14em;color:rgba(227,109,39,.85);pointer-events:none}
 /* Portfolio: Koordinaten je Revier, Höhenlinien in der Bühne, Bildwechsel wie ein Filmschnitt */
 html body .pr-coord{display:block;margin-top:6px}
 html body .pr-stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:url(/assets/brand/hoehenlinien/hl-16x9.svg) center bottom/cover no-repeat;opacity:.22;pointer-events:none;z-index:0}
@@ -122,3 +121,10 @@ html body .portfolio-region:not(.is-off) .pr-facts > *:nth-child(2){animation-de
 html body .portfolio-region:not(.is-off) .pr-facts > *:nth-child(3){animation-delay:.24s}
 html body .portfolio-region:not(.is-off) .pr-facts > *:nth-child(4){animation-delay:.36s}
 @media (prefers-reduced-motion:reduce){html body .portfolio-region .pr-stage,html body .portfolio-region .pr-facts > *{animation:none!important}}
+
+/* Höhenlinien hinter „Vier Reviere, vier Kunden“ (statt im Hero) */
+html body section.pf#referenzen{position:relative;isolation:isolate;overflow:hidden}
+html body section.pf#referenzen .hl-bg{position:absolute;left:0;right:0;top:40px;width:100%;height:clamp(560px,100vh,960px);z-index:-1;pointer-events:none;opacity:.45}
+.hl-bg path{fill:none;stroke:#e36d27;stroke-width:1.4;vector-effect:non-scaling-stroke}
+.hl-bg .hl-dot{fill:#f7f5f0}
+@media (max-width:700px){html body section.pf#referenzen .hl-bg{opacity:.3}}
