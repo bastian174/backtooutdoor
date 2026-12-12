@@ -122,6 +122,3 @@ html body .portfolio-region:not(.is-off) .pr-facts > *:nth-child(3){animation-de
 html body .portfolio-region:not(.is-off) .pr-facts > *:nth-child(4){animation-delay:.36s}
 @media (prefers-reduced-motion:reduce){html body .portfolio-region .pr-stage,html body .portfolio-region .pr-facts > *{animation:none!important}}
 
-/* Höhenlinien als ruhiges Band am unteren Rand von „Drei Formate aus einem Drehtag“ (wie im Footer) */
-html body #arbeit .pstage-pin{isolation:isolate}
-html body #arbeit .pstage-pin::after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;background:url(/assets/brand/hoehenlinien/hl-band.svg) center bottom/cover no-repeat;opacity:.18;z-index:-1;pointer-events:none}
