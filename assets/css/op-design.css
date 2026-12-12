@@ -196,3 +196,10 @@ html.fx #ablauf .step:not(.on) h3,html.fx #ablauf .step:not(.on) p{color:#9b978e
 input::placeholder,textarea::placeholder{color:#9b978e;opacity:1}
 .br-num{color:rgba(245,241,230,.42)!important}
 .op-statement .intro,.op .intro{max-width:68ch}
+
+/* Butterfly-Effect-Moment im Ablauf (12.12.): Linie zeichnet sich 01 → 04, Stufen leuchten auf */
+#ablauf .steps{position:relative}
+#ablauf .steps::before{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:#E36D27;transform-origin:left center;transform:scaleX(var(--p,0));z-index:1}
+@media (max-width:600px){#ablauf .steps::before{right:auto;bottom:0;width:2px;height:auto;top:0;transform-origin:center top;transform:scaleY(var(--p,0))}}
+html.fx #ablauf .step .bf{transition:color .5s,text-shadow .5s}
+html.fx #ablauf .step.on .bf{color:#5fd0d4;text-shadow:0 0 14px rgba(53,179,184,.55)}
