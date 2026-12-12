@@ -186,3 +186,13 @@ html.br-lock #opFly{opacity:0}
 .hotel-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .hotel-note{max-width:760px}
 @media (max-width:600px){.op-foot nav a{padding:6px 0}}
+
+/* Website-Skills-Check 12.12. (Impeccable): lesbarer Kontrast, keine einzelnen Wörter in der letzten Zeile */
+p,li,.lead,.intro,.svc p,.who-list span{text-wrap:pretty}
+h1,h2,h3,.hero-claim{text-wrap:balance}
+html.fx #ablauf .step:not(.on){opacity:1}
+html.fx #ablauf .step:not(.on) h3,html.fx #ablauf .step:not(.on) p{color:#9b978e}
+.stage-steps li small.op-vf{opacity:1}
+input::placeholder,textarea::placeholder{color:#9b978e;opacity:1}
+.br-num{color:rgba(245,241,230,.42)!important}
+.op-statement .intro,.op .intro{max-width:68ch}
