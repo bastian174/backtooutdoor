@@ -66,3 +66,32 @@ html body .shop-cat-header{border-radius:0!important}
 /* Linien-Raster (Leistungen, Zielgruppen, Journal): ein runder Block, Karten innen bündig – keine grauen Ecken */
 html body :is(.pkg-grid,.aud-grid,.journal-grid){border-radius:var(--r)!important;overflow:hidden}
 html body :is(.pkg-grid,.aud-grid,.journal-grid) > *:not(#x){border-radius:0!important}
+
+/* Feinschliff 12.12.2026 nach den Website-Skills (Impeccable, Emil Kowalski, No-AI-Slop).
+   Design, Farben und Schriften bleiben; nur Lesbarkeit, Umbrüche und Mindestgrößen. */
+html body p,html body li{text-wrap:pretty}
+html body h1,html body h2,html body h3{text-wrap:balance}
+/* kleine Beschriftungen nicht unter 12 px */
+html body .lc-tags span,html body .tag-chip{font-size:12px!important}
+/* gedämpfte Texte auf dunklem Grund lesbar */
+html body .lang-switch a{color:rgba(247,245,240,.8)}
+html body .pf-rtab small{color:rgba(247,245,240,.72)}
+html body .swipe-hint{color:rgba(247,245,240,.75)}
+html body .footer-bottom,html body .footer-bottom span,html body .footer-bottom a{color:rgba(247,245,240,.72)}
+html body .footer-col .eyebrow{color:#ef8a4c!important;opacity:1!important}
+html body [id^="rf-r"] em{color:rgba(247,245,240,.72)}
+/* kleines Orange auf dunkel etwas heller, auf hell etwas dunkler */
+html body #mediakit > .eyebrow,html body .pf-rtab .n,html body .rf-meta .tag-chip{color:#f08a4b}
+html body #leistungen .lc-nav .t-n{color:#bf561b}
+html body #leistungen .lc-nav .t-d{color:#5b6672}
+/* gedämpfte Texte auf hellem Grund */
+html body .shop-disclaimer,html body .pkg-note{color:#6b6458}
+/* aktive Schrittnummer: dunkle Ziffer auf Orange statt Creme */
+html.fx body .process-step.on .step-num{color:#1a1410}
+html body .shop-disclaimer,html body .pkg-note{color:#665f53!important}
+html body #leistungen .lc-nav .t-d{color:#5b6672!important}
+html body .shop-ad-label{font-size:11.5px!important;letter-spacing:.06em!important}
+html body .footer-bottom a,html body .footer-bottom span{font-size:12px!important}
+html body .swipe-hint{font-size:13px!important}
+@media (max-width:700px){html body .lc-brand{font-size:11.5px!important}html body .lc-nav button span{font-size:11.5px!important}}
+html body #leistungen .lc-nav .t-d,html body .shop-disclaimer,html body .pkg-note{opacity:1!important}
