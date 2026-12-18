@@ -1851,4 +1851,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://backtooutdoor.com/optimist-prein"/>
   </url>
   <url><loc>https://backtooutdoor.com/optimist-prein/agb</loc></url>
+  <url><loc>https://backtooutdoor.com/portfolio-en.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://backtooutdoor.com/namibia-reiseplanung-sossusvlei.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://backtooutdoor.com/victoria-falls-chobe.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://backtooutdoor.com/esim-suedliches-afrika.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://backtooutdoor.com/packliste-safari-dji.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
