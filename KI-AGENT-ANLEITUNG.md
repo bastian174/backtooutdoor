@@ -27,13 +27,25 @@ Test: `https://backtooutdoor.com/api/chat` im Browser öffnen → `"aktiv":true`
 |---|---|
 | `LEAD_WEBHOOK_URL` + `LEAD_SECRET` | Google-Apps-Script: Mail an info@, automatische Antwort an den Anfragenden, Eintrag in die Tabelle „BTO Anfragen“ (Anleitung: Einrichtung_Anfragen.md) |
 | `MEDIA_KIT_URL` | Link zum Media-Kit-PDF, wird bei Media-Kit-Anfragen automatisch mitgeschickt |
-| `BOOKING_URL` | Link zu deiner Terminbuchung (z. B. Google-Kalender-Terminbuchungsseite) – der Agent bietet dann direkt Termine an |
+| `BOOKING_URL` | Link zu deiner Terminbuchung – der Agent und die Antwort-Mails bieten dann direkt Termine an. Wir nutzen **Zeeg**: `https://zeeg.me/backtooutdoor/erstgespraech` (siehe unten) |
 | `GEMINI_MODEL` | Standard `gemini-2.5-flash`. Nur ändern, wenn nötig |
 | `ANTHROPIC_MODEL` | Standard `claude-haiku-4-5` (schnell, günstig). Nur ändern, wenn nötig |
 | `INFO_MAIL` / `INFO_MAIL_CC` | Empfänger der Anfragen ohne Webhook (Standard `info@backtooutdoor.com`), optional Kopie |
 | `IMMO_MAIL` | Jede Immobilien-Anfrage geht zusätzlich als Kopie an diese Adresse (Standard `infobacktooutdoor@gmail.com`). Einmalig die „Activate Form“-Mail von FormSubmit an diese Adresse bestätigen |
 
 Ohne Webhook gehen Anfragen über FormSubmit direkt an `INFO_MAIL` (einmalig die „Activate Form“-Mail bestätigen, auch im Spam-Ordner nachsehen); der Anfragende bekommt automatisch die Antwort-Mail. Jede Anfrage steht zusätzlich in **Vercel → Logs** (Suche nach „NEUER LEAD“).
+
+## Terminbuchung (Zeeg)
+Termine laufen über Zeeg (Workspace „Back to Outdoor“, mit Google-Kalender `infobacktooutdoor@gmail.com` verbunden).
+
+| Terminart | Dauer | Buchungslink |
+|---|---|---|
+| Erstgespräch | 30 Min | https://zeeg.me/backtooutdoor/erstgespraech |
+| Strategiegespräch | 60 Min | https://zeeg.me/backtooutdoor/strategiegespraech |
+
+- Interessenten bekommen den passenden Buchungslink und wählen den Termin selbst. Standard ist das Erstgespräch, das Strategiegespräch erst nach dem Erstgespräch.
+- Mails mit Buchungslink, die Claude schreibt, landen zuerst als Gmail-Entwurf und gehen erst nach Bastis OK raus.
+- Direkt buchen und freie Zeiten abfragen (Zeeg-Connector in Claude) geht erst mit einem bezahlten Zeeg-Tarif. Im Testzeitraum lehnt Zeeg das ab.
 
 ## Wissen ändern
 In `api/chat.js` den Block `WISSEN` bearbeiten (z. B. neue Referenz, neues Paket) → hochladen → fertig.
