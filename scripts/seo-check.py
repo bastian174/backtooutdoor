@@ -21,9 +21,13 @@ errors = []
 
 try:
     import json as _json
-    _rw = _json.load(open(os.path.join(ROOT, "vercel.json"))).get("rewrites", [])
+    _cfg = _json.load(open(os.path.join(ROOT, "vercel.json")))
 except Exception:
-    _rw = []
+    _cfg = {}
+_rw = _cfg.get("rewrites", [])
+# Adressen ohne .html liefert Vercel nur mit cleanUrls aus, sonst 404
+CLEAN_URLS = bool(_cfg.get("cleanUrls"))
+REDIRECTS = {r["source"] for r in _cfg.get("redirects", []) if ":" not in r.get("source", "")}
 # Exakte Rewrites (/optimist-prein -> /immobilien-showcase.html) und Platzhalter-Rewrites (/px/:path* -> Pexels)
 REWRITES = {r["source"]: r["destination"] for r in _rw if ":" not in r.get("source", "")}
 REWRITE_PREFIXES = tuple(r["source"].split(":", 1)[0] for r in _rw if ":" in r.get("source", ""))
@@ -49,7 +53,7 @@ def exists(path):
 def routable(path):
     """Datei existiert oder der Pfad wird über vercel.json-Rewrites ausgeliefert."""
     url = "/" + path.lstrip("/")
-    return (exists(path) or exists(path + ".html") or url in REWRITES
+    return (exists(path) or (CLEAN_URLS and exists(path + ".html")) or url in REWRITES or url in REDIRECTS
             or (REWRITE_PREFIXES and url.startswith(REWRITE_PREFIXES)))
 
 

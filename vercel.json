@@ -32,6 +32,31 @@
       "permanent": true
     },
     {
+      "source": "/mindset",
+      "destination": "/mindset.html",
+      "permanent": false
+    },
+    {
+      "source": "/gewohnheits-tetris",
+      "destination": "/gewohnheits-tetris.html",
+      "permanent": false
+    },
+    {
+      "source": "/datenschutz",
+      "destination": "/datenschutz.html",
+      "permanent": false
+    },
+    {
+      "source": "/impressum",
+      "destination": "/impressum.html",
+      "permanent": false
+    },
+    {
+      "source": "/agb",
+      "destination": "/agb.html",
+      "permanent": false
+    },
+    {
       "source": "/torrent",
       "destination": "/api/go?l=torrent-social",
       "permanent": false
