@@ -28,7 +28,7 @@ const WISSEN = `
 2. Content Serie – mehrere Drehtage über einen festgelegten Zeitraum; durchdachtes Set an Reels und Fotos (Social Media, Website, optional YouTube) plus kurze Content-Roadmap. Ideal für Saisonhighlights, neue Erlebnisse, wiederkehrende Touren.
 3. Content Studio Partnerschaft – laufende Zusammenarbeit mit regelmäßigen Drehterminen und gemeinsamem Redaktionsplan; laufender Content-Strom aus Foto, Video und UGC; Marken/Ausrüstung werden organisch eingebunden; regelmäßige kurze Abstimmung. Für Marken, Hotels, Destinationen, die langfristig denken.
 Zusatz: Gäste-Videos – bei begleiteten Touren können Gäste ihr persönliches Video direkt vor Ort kaufen (zusätzliche Einnahmequelle für den Anbieter) oder der Anbieter schenkt es ihnen. Kombinierbar mit jedem Paket.
-Preise: individuell je nach Umfang (Tourgröße, Häufigkeit, Einzelerlebnis vs. Partnerschaft). Angebot nach einem kurzen, kostenlosen Erstgespräch (ca. 15 Minuten, unverbindlich, ohne Verkaufsdruck).
+Preise: individuell je nach Umfang (Tourgröße, Häufigkeit, Einzelerlebnis vs. Partnerschaft). Angebot nach einem kurzen, kostenlosen Erstgespräch (ca. 30 Minuten, unverbindlich, ohne Verkaufsdruck).
 
 # Ablauf einer Zusammenarbeit
 1. Kurzes Erstgespräch – wir schauen uns euren aktuellen Auftritt an und finden Potenzial.
